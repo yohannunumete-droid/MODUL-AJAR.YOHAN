@@ -1,0 +1,6 @@
+{
+  "name": "Modul Ajar Interaktif",
+  "description": "Aplikasi web interaktif untuk menyusun, mengedit, dan mengelola modul ajar Kurikulum Merdeka yang dilengkapi dengan pengatur kurikulum, template siap pakai, bantuan AI (Gemini), serta integrasi Google Sheets dan Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
